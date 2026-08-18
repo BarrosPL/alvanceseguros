@@ -74,7 +74,7 @@ async function buscarFeed(termo) {
   const url = `${BASE}?q=${encodeURIComponent(termo)}&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
 
   const resposta = await fetch(url, {
-    headers: { "User-Agent": "AlvanceBlog/1.0 (+https://alvance.com.br)" },
+    headers: { "User-Agent": "AlvanceBlog/1.0 (+https://alvance.renanperrotti.com.br)" },
     signal: AbortSignal.timeout(20000),
   });
 

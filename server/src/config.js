@@ -74,7 +74,7 @@ export const config = {
 
   /* URL pública completa, usada nas tags canonical, og: e no sitemap.
      Precisa bater com o endereço real, senão o Google indexa o errado. */
-  siteUrl: texto("SITE_URL", "https://alvance.com.br").replace(/\/+$/, ""),
+  siteUrl: texto("SITE_URL", "https://alvance.renanperrotti.com.br").replace(/\/+$/, ""),
 
   /* ------------------------------- pastas -------------------------------- */
   /* Site estático versionado junto do código. */

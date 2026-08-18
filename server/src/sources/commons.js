@@ -15,7 +15,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 const API = "https://commons.wikimedia.org/w/api.php";
-const UA = "AlvanceBlog/1.0 (+https://alvance.com.br)";
+const UA = "AlvanceBlog/1.0 (+https://alvance.renanperrotti.com.br)";
 
 /* Arquivos que nunca servem de capa: vetores, mapas, brasões, capturas de
    tela e diagramas. O filtro é por nome porque a API não expõe categoria

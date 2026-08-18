@@ -13,12 +13,12 @@ do Commons. Sem volume, cada redeploy apaga os posts novos.
 ## Antes de subir: domínio, WhatsApp e chave da OpenAI
 
 1. **Domínio.** As tags `canonical` e `og:` das páginas estáticas estão
-   gravadas com `https://alvance.com.br`. Se o endereço real for outro, troque
+   gravadas com `https://alvance.renanperrotti.com.br`. Se o endereço real for outro, troque
    nas páginas e na variável `SITE_URL` — o mesmo valor alimenta o RSS e o
    sitemap do blog.
 
    ```bash
-   sed -i 's|https://alvance.com.br|https://SEU-DOMINIO|g' alvanceseguros/*.html
+   sed -i 's|https://alvance.renanperrotti.com.br|https://SEU-DOMINIO|g' alvanceseguros/*.html
    ```
 
 2. **WhatsApp.** O número `5511934421703` aparece em três lugares: nos links
@@ -80,7 +80,7 @@ vez de subir quebrado.
 ### Environment
 
 ```
-SITE_URL=https://alvance.com.br
+SITE_URL=https://alvance.renanperrotti.com.br
 BASE_PATH=
 DATA_DIR=/app/data
 
@@ -170,12 +170,12 @@ máquina e publique a pasta de novo.
 
 ### Conferir
 
-- `https://alvance.com.br/` — a home
-- `https://alvance.com.br/consorcio` — sem `.html` na barra de endereços
-- `https://alvance.com.br/blog/` — o índice, com os 6 posts do seed
-- `https://alvance.com.br/blog/o-custo-do-consorcio-que-ninguem-soma` — um artigo
-- `https://alvance.com.br/admin` — pede usuário e senha
-- `https://alvance.com.br/healthz` — deve responder `{"ok":true,"posts":6}`
+- `https://alvance.renanperrotti.com.br/` — a home
+- `https://alvance.renanperrotti.com.br/consorcio` — sem `.html` na barra de endereços
+- `https://alvance.renanperrotti.com.br/blog/` — o índice, com os 6 posts do seed
+- `https://alvance.renanperrotti.com.br/blog/o-custo-do-consorcio-que-ninguem-soma` — um artigo
+- `https://alvance.renanperrotti.com.br/admin` — pede usuário e senha
+- `https://alvance.renanperrotti.com.br/healthz` — deve responder `{"ok":true,"posts":6}`
 
 ### Testar a geração antes de esperar a terça
 
@@ -189,7 +189,7 @@ conta não tem.
 No Google Search Console, envie:
 
 ```
-https://alvance.com.br/blog/sitemap.xml
+https://alvance.renanperrotti.com.br/blog/sitemap.xml
 ```
 
 Ele lista a home, as páginas fixas e todos os posts. O `robots.txt` é servido
