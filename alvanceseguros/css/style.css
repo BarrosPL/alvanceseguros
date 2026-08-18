@@ -1,0 +1,1072 @@
+/* =========================================================
+   Alvance · Consórcios & Seguros
+   1. Reset e base
+   2. Tokens de tema
+   3. Cabeçalho e navegação
+   4. Hero
+   5. Faixa de confiança
+   6. Conquistas (consórcio)
+   7. Bloco consórcio
+   8. Simulador
+   9. Seguros
+   10. Soluções
+   11. Processo
+   12. Blog
+   13. Parceiros
+   14. Chamada final e rodapé
+   15. Responsivo
+   ========================================================= */
+
+/* ---------- 1. Reset e base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+img,
+svg,
+video,
+iframe {
+  display: block;
+  max-width: 100%;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  letter-spacing: inherit;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+small {
+  font-size: 80%;
+}
+
+/* ---------- 2. Tokens de tema ---------- */
+:root {
+  --ink: #020b19;
+  --blue: #041a3a;
+  --blue-2: #0a3264;
+  --steel: #9eabb9;
+  --pale: #edf2f6;
+  --white: #fbfcfd;
+
+  --font-body: Manrope, Arial, sans-serif;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+}
+
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:focus-visible {
+  outline: 2px solid var(--blue-2);
+  outline-offset: 3px;
+}
+
+/* Elementos tipográficos compartilhados */
+.eyebrow {
+  margin: 0 0 20px;
+  font: 10px var(--font-mono);
+  letter-spacing: 0.15em;
+  color: #6c819c;
+}
+
+.hero .eyebrow,
+.page-hero .eyebrow,
+.light .eyebrow,
+.final-cta .eyebrow {
+  color: #b9c6d5;
+}
+
+.hero h1,
+.page-hero h1,
+.section-head h2,
+.consortium h2,
+.simulator h2,
+.process h2,
+.blog-heading h2,
+.partners h2,
+.final-cta h2 {
+  margin: 0;
+  font: 600 clamp(43px, 5vw, 77px) / 0.99 var(--font-display);
+  letter-spacing: -0.05em;
+}
+
+.button,
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 19px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.2s;
+}
+
+.button.primary:hover,
+.nav-cta:hover {
+  background: #0c478d;
+}
+
+.button.ghost {
+  background: none;
+  border: 1px solid #7185a0;
+}
+
+.button.light {
+  background: #edf3f8;
+  color: var(--blue);
+}
+
+.button.full {
+  width: 100%;
+}
+
+.under-link {
+  display: inline-flex;
+  gap: 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--blue);
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* ---------- 3. Cabeçalho e navegação ---------- */
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 88px;
+  padding: 0 6vw;
+  background: #fff;
+  border-bottom: 1px solid #e4e9ed;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--blue);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.17em;
+}
+
+.brand small {
+  display: block;
+  margin-top: 6px;
+  font: 7px var(--font-mono);
+  letter-spacing: 0.16em;
+}
+
+.brand-symbol {
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 42px;
+  padding-bottom: 3px;
+  font: 600 27px var(--font-display);
+  color: #06162d;
+  background: linear-gradient(115deg, #f9fbfc 4%, #7c8996 33%, #dbe1e7 51%, #485665 81%);
+  clip-path: polygon(50% 0, 100% 100%, 77% 100%, 50% 49%, 23% 100%, 0 100%);
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  color: #455468;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+nav a:hover {
+  color: var(--blue);
+}
+
+nav a[aria-current="page"] {
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--blue);
+  color: var(--blue);
+}
+
+.nav-cta:hover,
+.nav-cta[aria-current="page"] {
+  color: #fff;
+  border-bottom: 0;
+}
+
+.menu-button {
+  display: none;
+  border: 0;
+  background: none;
+  color: var(--blue);
+  cursor: pointer;
+}
+
+/* ---------- 4. Hero ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1.03fr 0.97fr;
+  min-height: 680px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.hero-copy {
+  position: relative;
+  z-index: 1;
+  padding: 113px 6vw 80px;
+}
+
+.hero .lead {
+  max-width: 480px;
+  margin: 28px 0;
+  color: #cfdae5;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-proof {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 75px;
+  color: #afbdcc;
+  font-size: 10px;
+}
+
+.hero-proof b {
+  color: #fff;
+  font: 500 26px var(--font-display);
+}
+
+.hero-image {
+  position: relative;
+  min-height: 440px;
+  overflow: hidden;
+}
+
+.hero-image img,
+.conquest-card img,
+.consortium-photo img,
+.insurance-detail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-image-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #020b1985, transparent 55%),
+    linear-gradient(transparent 42%, #020b1985);
+}
+
+.hero-tag {
+  position: absolute;
+  right: 9%;
+  bottom: 10%;
+  width: 250px;
+  padding: 20px;
+  background: #07182eaa;
+  border: 1px solid #adb9c7;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.hero-tag span {
+  font: 9px var(--font-mono);
+  letter-spacing: 0.18em;
+  color: #b9c7d4;
+}
+
+.hero-tag strong {
+  display: block;
+  margin-top: 19px;
+  font: 500 24px / 1.15 var(--font-display);
+}
+
+/* Topo compacto das páginas internas */
+.page-hero {
+  padding: 100px 8vw 88px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.page-hero h1 {
+  font-size: clamp(40px, 4.6vw, 66px);
+}
+
+.page-hero > p:not(.eyebrow) {
+  max-width: 620px;
+  margin-top: 26px;
+  color: #cfdae5;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.page-hero .hero-actions {
+  margin-top: 34px;
+}
+
+/* ---------- 5. Faixa de confiança ---------- */
+.trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 23px;
+  padding: 23px 6vw;
+  background: linear-gradient(100deg, #dbe3eb, #f6f8fa, #d2dce6);
+  color: #41566f;
+  font: 9px var(--font-mono);
+  letter-spacing: 0.14em;
+}
+
+.trust-strip i {
+  width: 1px;
+  height: 15px;
+  background: #8c9baa;
+}
+
+/* ---------- 6. Conquistas ---------- */
+.conquests {
+  padding: 115px 8vw;
+}
+
+.section-head {
+  max-width: 770px;
+}
+
+.section-head > p:last-child {
+  max-width: 600px;
+  margin: 30px 0 0;
+  color: #5a6a7d;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.conquest-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 60px;
+}
+
+.conquest-card {
+  position: relative;
+  min-height: 408px;
+  overflow: hidden;
+  color: #fff;
+}
+
+.conquest-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 30%, #04101fed 93%);
+}
+
+.conquest-card img {
+  position: absolute;
+  inset: 0;
+  transition: transform 0.5s;
+}
+
+.conquest-card:hover img {
+  transform: scale(1.05);
+}
+
+.conquest-card > div {
+  position: absolute;
+  inset: auto 24px 25px;
+  z-index: 1;
+}
+
+.conquest-card span,
+.insurance-detail .detail-copy > p,
+.blog-grid p {
+  font: 9px var(--font-mono);
+  letter-spacing: 0.13em;
+  color: #d4deeb;
+}
+
+.conquest-card h3 {
+  margin: 14px 0 6px;
+  font: 500 36px var(--font-display);
+}
+
+.conquest-card p {
+  max-width: 200px;
+  margin: 0 0 23px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.conquest-card b {
+  font-size: 11px;
+}
+
+/* ---------- 7. Bloco consórcio ---------- */
+.consortium {
+  display: grid;
+  grid-template-columns: 0.94fr 1.06fr;
+  min-height: 620px;
+  background: var(--pale);
+}
+
+.consortium-photo {
+  min-height: 500px;
+}
+
+.consortium-copy {
+  padding: 105px 8vw 85px;
+}
+
+.consortium-copy > p:not(.eyebrow) {
+  margin: 27px 0;
+  color: #4e6075;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.check-list {
+  display: grid;
+  gap: 11px;
+  margin: 30px 0;
+  color: #334d6a;
+  font-size: 12px;
+}
+
+/* ---------- 8. Simulador ---------- */
+.simulator {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 100px;
+  padding: 100px 8vw;
+  background: #fff;
+}
+
+.simulator > div > p:not(.eyebrow) {
+  max-width: 440px;
+  color: #596a7f;
+  line-height: 1.8;
+}
+
+.simulator-box {
+  padding: 37px;
+  background: var(--ink);
+  color: #fff;
+  box-shadow: 0 18px 50px #071a3520;
+}
+
+.simulator-box label {
+  display: block;
+  margin-bottom: 20px;
+  color: #b5c2d0;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.simulator-box input,
+.simulator-box select {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid #7086a2;
+  background: none;
+  color: #fff;
+  font: 500 20px var(--font-display);
+}
+
+.simulator-box option {
+  color: var(--ink);
+}
+
+.sim-result {
+  padding: 19px 0 25px;
+}
+
+.sim-result span,
+.sim-result small {
+  display: block;
+  color: #aebccc;
+  font-size: 10px;
+}
+
+.sim-result strong {
+  display: block;
+  margin: 4px 0;
+  font: 600 32px var(--font-display);
+}
+
+/* ---------- 9. Seguros ---------- */
+.insurance {
+  padding: 112px 8vw;
+  background: var(--blue);
+  color: #fff;
+}
+
+.insurance .section-head {
+  max-width: none;
+}
+
+.insurance-chooser {
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  gap: 24px;
+  margin-top: 60px;
+}
+
+.insurance-menu {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid #59789d;
+}
+
+.insurance-menu button,
+.insurance-menu a {
+  display: grid;
+  grid-template-columns: 30px 1fr 20px;
+  gap: 10px;
+  padding: 20px 9px;
+  border: 0;
+  border-bottom: 1px solid #59789d;
+  background: none;
+  color: #bdcce0;
+  text-align: left;
+  font: 500 21px var(--font-display);
+  cursor: pointer;
+}
+
+.insurance-menu button span,
+.insurance-menu a span {
+  margin-top: 7px;
+  font: 10px var(--font-mono);
+}
+
+.insurance-menu button.active,
+.insurance-menu a:hover {
+  background: #0b396e;
+  color: #fff;
+}
+
+.insurance-detail {
+  position: relative;
+  min-height: 470px;
+  overflow: hidden;
+}
+
+.insurance-detail img {
+  position: absolute;
+  inset: 0;
+}
+
+.detail-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #020b19e8, transparent);
+}
+
+.detail-copy {
+  position: relative;
+  z-index: 1;
+  width: min(500px, 100%);
+  padding: 52px;
+}
+
+.detail-copy h3 {
+  margin: 17px 0;
+  font: 500 47px var(--font-display);
+}
+
+.detail-content {
+  color: #d9e2ec;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.detail-content ul {
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.detail-content li::before {
+  content: "✓";
+  margin-right: 9px;
+  color: #b4d3fa;
+}
+
+/* ---------- 10. Soluções (página solucoes.html) ---------- */
+.solutions {
+  padding: 110px 8vw 0;
+}
+
+.solution-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 55px;
+}
+
+.solution-card {
+  display: flex;
+  flex-direction: column;
+  padding: 42px 38px;
+  background: var(--pale);
+}
+
+.solution-card .eyebrow {
+  margin-bottom: 14px;
+  color: #6c819c;
+}
+
+.solution-card h3 {
+  margin-bottom: 18px;
+  color: var(--blue);
+  font: 500 34px var(--font-display);
+}
+
+.solution-card > p:not(.eyebrow) {
+  color: #4e6075;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.solution-card ul {
+  display: grid;
+  gap: 10px;
+  margin: 26px 0 32px;
+  color: #334d6a;
+  font-size: 12px;
+}
+
+.solution-card li::before {
+  content: "✓";
+  margin-right: 9px;
+  color: var(--blue-2);
+}
+
+.solution-card .under-link {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+/* ---------- 11. Processo ---------- */
+.process {
+  padding: 110px 8vw;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 42px;
+  margin-top: 60px;
+}
+
+.process-grid article {
+  padding-top: 20px;
+  border-top: 2px solid var(--blue);
+}
+
+.process-grid b {
+  color: #718197;
+  font: 10px var(--font-mono);
+}
+
+.process-grid h3 {
+  margin: 22px 0 8px;
+  font: 500 31px var(--font-display);
+}
+
+.process-grid p {
+  color: #617087;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ---------- 12. Blog ---------- */
+.blog-section {
+  padding: 108px 8vw;
+  background: #e3eaf0;
+}
+
+.blog-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.blog-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 15px;
+  margin-top: 45px;
+}
+
+.blog-grid article {
+  display: flex;
+  flex-direction: column;
+  min-height: 230px;
+  padding: 28px;
+  background: #fff;
+}
+
+.blog-grid .featured-post {
+  grid-row: span 2;
+  min-height: 475px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.blog-grid h3 {
+  margin: 0;
+  color: var(--blue);
+  font: 500 25px / 1.1 var(--font-display);
+}
+
+.featured-post h3 {
+  color: #fff;
+  font-size: 39px;
+}
+
+.blog-grid a {
+  margin-top: auto;
+  color: var(--blue);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.featured-post a {
+  color: #fff;
+}
+
+.blog-grid .promo {
+  background: linear-gradient(135deg, #09264d, #1e598e);
+}
+
+.promo h3,
+.promo a {
+  color: #fff;
+}
+
+/* ---------- 13. Parceiros ---------- */
+.partners {
+  padding: 108px 8vw;
+}
+
+.partners h2 {
+  font-size: clamp(38px, 4.4vw, 62px);
+}
+
+.partner-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 50px;
+  border-top: 1px solid #c4d0db;
+}
+
+.partner-grid a {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 165px;
+  padding: 23px 18px;
+  border-right: 1px solid #c4d0db;
+  border-bottom: 1px solid #c4d0db;
+}
+
+.partner-grid a:first-child {
+  border-left: 1px solid #c4d0db;
+}
+
+.partner-grid strong {
+  color: var(--blue);
+  font: 500 24px var(--font-display);
+}
+
+.partner-grid span,
+.partners small {
+  color: #607087;
+  font-size: 11px;
+}
+
+.partner-grid a > span:last-child {
+  margin-top: auto;
+}
+
+.partners > small {
+  display: block;
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+/* ---------- 14. Chamada final e rodapé ---------- */
+.final-cta {
+  padding: 120px 8vw;
+  background: var(--ink);
+  color: #fff;
+  text-align: center;
+}
+
+.final-cta h2 {
+  margin-bottom: 34px;
+}
+
+footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 45px 6vw;
+  background: #020914;
+  color: #c6d3df;
+}
+
+footer .brand {
+  color: #fff;
+}
+
+footer div {
+  display: flex;
+  justify-content: flex-end;
+  gap: 23px;
+  font-size: 11px;
+}
+
+footer p {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 20px;
+  border-top: 1px solid #2b405a;
+  color: #8295a9;
+  font-size: 10px;
+}
+
+/* ---------- 15. Responsivo ---------- */
+@media (max-width: 800px) {
+  .nav-wrap {
+    height: 70px;
+    padding: 0 5vw;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 69px;
+    right: 0;
+    left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 5vw;
+    background: #fff;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .hero,
+  .consortium,
+  .simulator,
+  .insurance-chooser {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    padding: 80px 8vw 65px;
+  }
+
+  .hero-image {
+    min-height: 420px;
+  }
+
+  .page-hero {
+    padding: 72px 8vw 64px;
+  }
+
+  .solutions {
+    padding: 78px 8vw 0;
+  }
+
+  .solution-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conquests,
+  .insurance,
+  .process,
+  .partners {
+    padding: 78px 8vw;
+  }
+
+  .conquest-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .conquest-card {
+    min-height: 340px;
+  }
+
+  .consortium-copy {
+    padding: 76px 8vw;
+  }
+
+  .simulator {
+    gap: 45px;
+    padding: 75px 8vw;
+  }
+
+  .insurance-chooser {
+    gap: 30px;
+  }
+
+  .blog-section {
+    padding: 75px 8vw;
+  }
+
+  .blog-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .blog-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .blog-grid .featured-post {
+    grid-area: auto / 1 / auto / -1;
+    min-height: 330px;
+  }
+
+  .process-grid {
+    gap: 25px;
+  }
+
+  .partner-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 470px) {
+  .brand {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .page-hero h1 {
+    font-size: 40px;
+  }
+
+  .solution-card {
+    padding: 32px 24px;
+  }
+
+  .hero-tag {
+    right: 7%;
+    bottom: 7%;
+  }
+
+  .trust-strip {
+    gap: 12px;
+  }
+
+  .conquest-grid,
+  .blog-grid,
+  .partner-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conquest-card {
+    min-height: 370px;
+  }
+
+  .insurance-menu button {
+    font-size: 19px;
+  }
+
+  .detail-copy {
+    padding: 34px 23px;
+  }
+
+  .detail-copy h3 {
+    font-size: 40px;
+  }
+
+  .blog-grid .featured-post {
+    min-height: 360px;
+  }
+
+  footer {
+    grid-template-columns: 1fr;
+  }
+
+  footer div {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}

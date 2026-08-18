@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seguros | Alvance</title>
+  <meta name="description" content="Seguro auto, de vida, residencial e empresarial com coberturas explicadas antes da contratação.">
+  <meta name="theme-color" content="#020b19">
+
+  <link rel="canonical" href="https://alvance.com.br/seguros">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Alvance">
+  <meta property="og:title" content="Seguros | Alvance">
+  <meta property="og:description" content="Seguro auto, de vida, residencial e empresarial com coberturas explicadas antes da contratação.">
+  <meta property="og:url" content="https://alvance.com.br/seguros">
+  <meta property="og:image" content="https://alvance.com.br/img/alvance-home-suv.png">
+
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+
+  <!-- ============ CABEÇALHO ============ -->
+  <header class="nav-wrap">
+    <a class="brand" href="./" aria-label="Alvance, início">
+      <span class="brand-symbol" aria-hidden="true">A</span>
+      <span>ALVANCE<small>CONSÓRCIOS &amp; SEGUROS</small></span>
+    </a>
+
+    <button class="menu-button" type="button" id="menu-button" aria-expanded="false" aria-controls="menu-principal">Menu</button>
+
+    <nav id="menu-principal" aria-label="Navegação principal">
+      <a href="consorcio">Consórcio</a>
+      <a href="seguros" aria-current="page">Seguros</a>
+      <a href="solucoes">Soluções</a>
+      <a href="blog/">Blog</a>
+      <a class="nav-cta" href="https://wa.me/5511934421703?text=Ol%C3%A1%2C%20quero%20uma%20simula%C3%A7%C3%A3o%20com%20a%20Alvance." target="_blank" rel="noreferrer">
+        Fale com a Alvance <span aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- ============ TOPO DA PÁGINA ============ -->
+  <section class="page-hero">
+    <p class="eyebrow">SEGUROS QUE EXPLICAM O QUE PROTEGEM</p>
+    <h1>Quando acontece um imprevisto,<br><em>o que não pode parar?</em></h1>
+    <p>Auto, vida, residencial e empresarial. Você compara coberturas, entende exclusões e escolhe o que faz sentido para a sua rotina.</p>
+  </section>
+
+  <!-- ============ SELETOR DE SEGUROS ============ -->
+  <section class="insurance">
+    <div class="insurance-chooser">
+      <div class="insurance-menu" role="tablist" aria-label="Tipos de seguro">
+        <button type="button" class="active" role="tab" id="seguro-auto" aria-selected="true" aria-controls="painel-seguro" data-seguro="auto">
+          <span>01</span>Seguro Auto<span aria-hidden="true">→</span>
+        </button>
+        <button type="button" role="tab" id="seguro-vida" aria-selected="false" aria-controls="painel-seguro" data-seguro="vida">
+          <span>02</span>Seguro de Vida<span aria-hidden="true">→</span>
+        </button>
+        <button type="button" role="tab" id="seguro-residencial" aria-selected="false" aria-controls="painel-seguro" data-seguro="residencial">
+          <span>03</span>Seguro Residencial<span aria-hidden="true">→</span>
+        </button>
+        <button type="button" role="tab" id="seguro-empresarial" aria-selected="false" aria-controls="painel-seguro" data-seguro="empresarial">
+          <span>04</span>Seguro Empresarial<span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <article class="insurance-detail" id="painel-seguro" role="tabpanel" aria-labelledby="seguro-auto">
+        <img id="seguro-imagem" src="img/alvance-car.png" alt="" loading="lazy">
+        <div class="detail-shade"></div>
+        <div class="detail-copy">
+          <p><span id="seguro-numero">01</span> · PROTEÇÃO ALVANCE</p>
+          <h3 id="seguro-titulo">Seguro Auto</h3>
+          <div class="detail-content">
+            <p id="seguro-descricao">Proteção para colisão, roubo e furto, danos a terceiros, assistência 24h e coberturas que podem ser desenhadas para sua rotina.</p>
+            <ul id="seguro-coberturas">
+              <li>Assistência 24 horas</li>
+              <li>Cobertura para terceiros</li>
+              <li>Carro reserva conforme contratação</li>
+            </ul>
+            <a class="button light" id="seguro-cta" href="https://wa.me/5511934421703?text=Ol%C3%A1%2C%20quero%20uma%20simula%C3%A7%C3%A3o%20com%20a%20Alvance.%20Quero%20conhecer%20Seguro%20Auto." target="_blank" rel="noreferrer">
+              Falar sobre esta proteção <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PROCESSO ============ -->
+  <section class="process">
+    <p class="eyebrow">ATENDIMENTO QUE NÃO EMPURRA PRODUTO</p>
+    <h2>Você entende antes<br>de contratar.</h2>
+    <div class="process-grid">
+      <article>
+        <b>01</b>
+        <h3>Ouvir</h3>
+        <p>Seu momento, meta e o que exige proteção.</p>
+      </article>
+      <article>
+        <b>02</b>
+        <h3>Comparar</h3>
+        <p>Alternativas, regras, custos e coberturas explicados de forma clara.</p>
+      </article>
+      <article>
+        <b>03</b>
+        <h3>Avançar</h3>
+        <p>Você escolhe com orientação e acompanhamento.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PARCEIROS ============ -->
+  <section class="partners">
+    <p class="eyebrow">PARCEIROS PRINCIPAIS</p>
+    <h2>Grandes seguradoras.<br>Escolhas bem orientadas.</h2>
+    <div class="partner-grid">
+      <a href="https://www.portoseguro.com.br/" target="_blank" rel="noreferrer">
+        <strong>PORTO</strong><span>Seguros e serviços</span><span aria-hidden="true">→</span>
+      </a>
+      <a href="https://www.portoseguro.com.br/consorcio" target="_blank" rel="noreferrer">
+        <strong>PORTO BANK</strong><span>Consórcios</span><span aria-hidden="true">→</span>
+      </a>
+      <a href="https://rodobens.com.br/consorcio/" target="_blank" rel="noreferrer">
+        <strong>RODOBENS</strong><span>Consórcios</span><span aria-hidden="true">→</span>
+      </a>
+      <a href="https://rodobank.com.br/" target="_blank" rel="noreferrer">
+        <strong>RODOBANK</strong><span>Soluções financeiras</span><span aria-hidden="true">→</span>
+      </a>
+    </div>
+    <small>Produtos, disponibilidade, regras, custos e condições variam conforme administradora, seguradora, perfil e regulamento vigente.</small>
+  </section>
+
+  <!-- ============ CHAMADA FINAL ============ -->
+  <section class="final-cta">
+    <p class="eyebrow">ALVANCE · CONSÓRCIOS &amp; SEGUROS</p>
+    <h2>Proteja o que já é seu<br>enquanto conquista o resto.</h2>
+    <a class="button light" href="https://wa.me/5511934421703?text=Ol%C3%A1%2C%20quero%20uma%20simula%C3%A7%C3%A3o%20com%20a%20Alvance." target="_blank" rel="noreferrer">
+      Falar com a Alvance <span aria-hidden="true">→</span>
+    </a>
+  </section>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer>
+    <a class="brand" href="./">
+      <span class="brand-symbol" aria-hidden="true">A</span>
+      <span>ALVANCE<small>CONSÓRCIOS &amp; SEGUROS</small></span>
+    </a>
+    <div>
+      <a href="mailto:contato@alvance.com.br">contato@alvance.com.br</a>
+      <a href="https://instagram.com/alvance.oficial" target="_blank" rel="noreferrer">@alvance.oficial</a>
+    </div>
+    <p>© <span id="ano-atual">2026</span> Alvance. Planejar é cuidar.</p>
+  </footer>
+
+</main>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
